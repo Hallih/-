@@ -19,3 +19,1604 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نحن الحل - خدمات يومية متكاملة</title>
+    <meta name="description" content="موقع إلكتروني لحجز وإدارة الخدمات اليومية مثل التنظيف، الصيانة، التوصيل، والمساعدة الشخصية">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>نحن الحل</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">الرئيسية</a>
+                <a href="#services" class="nav-link">الخدمات</a>
+                <a href="#about" class="nav-link">من نحن</a>
+                <a href="#contact" class="nav-link">اتصل بنا</a>
+            </div>
+            
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">خدمات يومية بجودة استثنائية</h1>
+            <p class="hero-subtitle">نوفر حلولاً شاملة للخدمات المنزلية والشخصية بمهنية عالية وموثوقية تامة</p>
+            <a href="#services" class="cta-btn">استعرض خدماتنا <i class="fas fa-arrow-left"></i></a>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card">
+                <i class="fas fa-star"></i>
+                <h3>خدمة 24/7</h3>
+                <p>متاحون على مدار الساعة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section class="services-section" id="services">
+        <h2 class="section-title">خدماتنا المميزة</h2>
+        <p class="section-subtitle">نقدم مجموعة واسعة من الخدمات لتلبية جميع احتياجاتك</p>
+        
+        <div class="services-grid">
+            <!-- خدمة 1 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-broom"></i>
+                </div>
+                <h3>تنظيف المنازل</h3>
+                <p>خدمة تنظيف شاملة للمنازل، المكاتب، والشقق باستخدام أحدث المعدات ومنظفات آمنة.</p>
+                <button class="service-btn" data-service="تنظيف المنازل">طلب الخدمة</button>
+            </div>
+            
+            <!-- خدمة 2 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3>صيانة وإصلاحات</h3>
+                <p>إصلاحات كهرباء، سباكة، أعمال النجارة، وتصليح الأجهزة المنزلية.</p>
+                <button class="service-btn" data-service="صيانة وإصلاحات">طلب الخدمة</button>
+            </div>
+            
+            <!-- خدمة 3 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shopping-basket"></i>
+                </div>
+                <h3>توصيل مشتريات</h3>
+                <p>توصيل البقالة، الأدوية، والمستلزمات المنزلية من أقرب المتاجر إلى باب منزلك.</p>
+                <button class="service-btn" data-service="توصيل مشتريات">طلب الخدمة</button>
+            </div>
+            
+            <!-- خدمة 4 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paw"></i>
+                </div>
+                <h3>رعاية الحيوانات</h3>
+                <p>خدمات المشي، التطعيم، الاستحمام، والعناية بالحيوانات الأليفة.</p>
+                <button class="service-btn" data-service="رعاية الحيوانات">طلب الخدمة</button>
+            </div>
+            
+            <!-- خدمة 5 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h3>مساعدة شخصية</h3>
+                <p>مساعدتك في المهام اليومية، المواعيد، والتخطيط الشخصي.</p>
+                <button class="service-btn" data-service="مساعدة شخصية">طلب الخدمة</button>
+            </div>
+            
+            <!-- خدمة 6 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>نقل الأثاث</h3>
+                <p>خدمات نقل وتغليف الأثاث باحترافية وأمان كامل.</p>
+                <button class="service-btn" data-service="نقل الأثاث">طلب الخدمة</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الطلب -->
+    <section class="request-section" id="request">
+        <div class="request-container">
+            <div class="request-info">
+                <h2>كيف تطلب خدمة؟</h2>
+                <div class="steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <h4>اختر الخدمة</h4>
+                        <p>اختر من قائمة الخدمات المتنوعة</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <h4>املأ التفاصيل</h4>
+                        <p>حدد وقت ومكان الخدمة المطلوبة</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <h4>تأكيد الطلب</h4>
+                        <p>سنقوم بالتواصل معك للتأكيد</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="request-form">
+                <h3>اطلب خدمتك الآن</h3>
+                <form id="serviceRequestForm">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل *</label>
+                        <input type="text" id="name" required placeholder="أدخل اسمك الكامل">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف *</label>
+                        <input type="tel" id="phone" required placeholder="05xxxxxxxx">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="serviceType">نوع الخدمة *</label>
+                        <select id="serviceType" required>
+                            <option value="">اختر الخدمة</option>
+                            <option value="تنظيف المنازل">تنظيف المنازل</option>
+                            <option value="صيانة وإصلاحات">صيانة وإصلاحات</option>
+                            <option value="توصيل مشتريات">توصيل مشتريات</option>
+                            <option value="رعاية الحيوانات">رعاية الحيوانات</option>
+                            <option value="مساعدة شخصية">مساعدة شخصية</option>
+                            <option value="نقل الأثاث">نقل الأثاث</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date">تاريخ الخدمة *</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="details">تفاصيل إضافية</label>
+                        <textarea id="details" rows="4" placeholder="أضف أي تفاصيل إضافية عن الخدمة المطلوبة"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> إرسال الطلب
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم من نحن -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-image">
+                <div class="image-frame">
+                    <i class="fas fa-award"></i>
+                    <h4>جودة مضمونة</h4>
+                </div>
+            </div>
+            <div class="about-content">
+                <h2>من نحن</h2>
+                <p>"نحن الحل" منصة رائدة في تقديم الخدمات اليومية باحترافية عالية. نؤمن بأن الوقت أثمن ما تملك، لذا نقدم خدمات موثوقة وسريعة لتسهيل حياتك اليومية.</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>فريق مدرب ومحترف</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>أسعار تنافسية</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>ضمان الجودة</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>دعم فني 24/7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">تواصل معنا</h2>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>الهاتف</h4>
+                        <p>+966 55 123 4567</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>البريد الإلكتروني</h4>
+                        <p>info@nahno-alhall.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>ساعات العمل</h4>
+                        <p>24 ساعة / 7 أيام</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>الموقع</h4>
+                        <p>المملكة العربية السعودية</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3>أرسل رسالة</h3>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="اسمك" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="بريدك الإلكتروني" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" placeholder="الموضوع" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea placeholder="رسالتك" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- نافذة النتيجة -->
+    <div class="result-modal" id="resultModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 id="modalTitle">تم استلام طلبك بنجاح!</h3>
+            <p id="modalMessage">سنقوم بالتواصل معك خلال 24 ساعة لتأكيد الخدمة المطلوبة.</p>
+            <button class="modal-btn" id="closeModalBtn">حسناً</button>
+        </div>
+    </div>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>نحن الحل</span>
+                </a>
+                <p>منصة الخدمات اليومية الموثوقة</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>روابط سريعة</h4>
+                <a href="#home">الرئيسية</a>
+                <a href="#services">الخدمات</a>
+                <a href="#about">من نحن</a>
+                <a href="#contact">اتصل بنا</a>
+            </div>
+            
+            <div class="footer-services">
+                <h4>خدماتنا</h4>
+                <a href="#services">تنظيف المنازل</a>
+                <a href="#services">الصيانة والإصلاحات</a>
+                <a href="#services">توصيل المشتريات</a>
+                <a href="#services">رعاية الحيوانات</a>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4>اشترك في نشرتنا</h4>
+                <p>كن أول من يعرف عن عروضنا وخدماتنا الجديدة</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="بريدك الإلكتروني">
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2026 "نحن الحل" - جميع الحقوق محفوظة</p>
+            <p>تم التطوير بكل ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+/* ===== إعدادات عامة ===== */
+:root {
+    --primary-color: #2d8cf0;
+    --secondary-color: #ff6b6b;
+    --dark-color: #2c3e50;
+    --light-color: #f8f9fa;
+    --success-color: #27ae60;
+    --warning-color: #f39c12;
+    --gray-color: #95a5a6;
+    --border-radius: 12px;
+    --box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+    direction: rtl;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== الشريط العلوي ===== */
+.navbar {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 1rem 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo i {
+    margin-left: 10px;
+    font-size: 1.8rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    transition: var(--transition);
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-color);
+    background-color: rgba(45, 140, 240, 0.1);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--dark-color);
+    cursor: pointer;
+}
+
+/* ===== القسم الرئيسي ===== */
+.hero {
+    padding: 120px 20px 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+}
+
+.cta-btn:hover {
+    background-color: #ff5252;
+    transform: translateY(-3px);
+    box-shadow: var(--box-shadow);
+}
+
+.cta-btn i {
+    margin-right: 10px;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.floating-card {
+    background: white;
+    color: var(--dark-color);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    max-width: 250px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.floating-card i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+/* ===== قسم الخدمات ===== */
+.services-section {
+    padding: 5rem 20px;
+    background-color: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--gray-color);
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.service-card {
+    background: var(--light-color);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    text-align: center;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary-color);
+    box-shadow: var(--box-shadow);
+}
+
+.service-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--primary-color), #764ba2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+}
+
+.service-icon i {
+    font-size: 2rem;
+    color: white;
+}
+
+.service-card h3 {
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+.service-card p {
+    color: var(--gray-color);
+    margin-bottom: 1.5rem;
+}
+
+.service-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.service-btn:hover {
+    background-color: #1a73e8;
+}
+
+/* ===== قسم الطلب ===== */
+.request-section {
+    padding: 5rem 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.request-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.request-info h2 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: var(--dark-color);
+}
+
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.step {
+    display: flex;
+    align-items: start;
+    gap: 1rem;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.step h4 {
+    margin-bottom: 0.5rem;
+    color: var(--dark-color);
+}
+
+.request-form {
+    background: white;
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.request-form h3 {
+    margin-bottom: 2rem;
+    color: var(--dark-color);
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--dark-color);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Cairo', sans-serif;
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--primary-color), #764ba2);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: var(--transition);
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--box-shadow);
+}
+
+/* ===== قسم من نحن ===== */
+.about-section {
+    padding: 5rem 20px;
+    background-color: white;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+}
+
+.image-frame {
+    background: linear-gradient(135deg, var(--primary-color), #764ba2);
+    border-radius: var(--border-radius);
+    padding: 3rem;
+    text-align: center;
+    color: white;
+    box-shadow: var(--box-shadow);
+}
+
+.image-frame i {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.about-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--dark-color);
+}
+
+.about-content p {
+    color: var(--gray-color);
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.feature i {
+    color: var(--success-color);
+    font-size: 1.2rem;
+}
+
+/* ===== قسم الاتصال ===== */
+.contact-section {
+    padding: 5rem 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 3rem auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.contact-item i {
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+
+.contact-item h4 {
+    margin-bottom: 0.5rem;
+    color: var(--dark-color);
+}
+
+.contact-form {
+    background: white;
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.contact-form h3 {
+    margin-bottom: 2rem;
+    color: var(--dark-color);
+    text-align: center;
+}
+
+/* ===== نافذة النتيجة ===== */
+.result-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+}
+
+.result-modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 3rem;
+    border-radius: var(--border-radius);
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+    animation: modalFade 0.3s ease;
+}
+
+@keyframes modalFade {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.close-modal {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--gray-color);
+}
+
+.modal-icon {
+    font-size: 4rem;
+    color: var(--success-color);
+    margin-bottom: 1.5rem;
+}
+
+.modal-content h3 {
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+.modal-content p {
+    color: var(--gray-color);
+    margin-bottom: 2rem;
+}
+
+.modal-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.modal-btn:hover {
+    background: #1a73e8;
+}
+
+/* ===== التذييل ===== */
+.footer {
+    background: var(--dark-color);
+    color: white;
+    padding: 4rem 20px 2rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+}
+
+.footer-brand .logo {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.footer-brand p {
+    color: #bdc3c7;
+    margin-bottom: 1.5rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+.footer-links,
+.footer-services {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footer-links h4,
+.footer-services h4,
+.footer-newsletter h4 {
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+}
+
+.footer-links a,
+.footer-services a {
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-links a:hover,
+.footer-services a:hover {
+    color: var(--primary-color);
+    padding-right: 10px;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.newsletter-form input::placeholder {
+    color: #bdc3c7;
+}
+
+.newsletter-form button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    width: 45px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.newsletter-form button:hover {
+    background: #1a73e8;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 3rem auto 0;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    color: #bdc3c7;
+    font-size: 0.9rem;
+}
+
+/* ===== التجاوب مع الشاشات الصغيرة ===== */
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 3rem;
+    }
+    
+    .request-container,
+    .about-container,
+    .contact-container,
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+    
+    .nav-links {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 2rem;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        transition: var(--transition);
+    }
+    
+    .nav-links.active {
+        left: 0;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .features {
+        grid-template-columns: 1fr;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .request-form,
+    .contact-form {
+        padding: 1.5rem;
+    }
+}
+// ===== تهيئة التطبيق =====
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('موقع "نحن الحل" جاهز للتشغيل!');
+    
+    // ===== تهيئة المتغيرات =====
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.querySelector('.nav-links');
+    const serviceRequestForm = document.getElementById('serviceRequestForm');
+    const contactForm = document.getElementById('contactForm');
+    const resultModal = document.getElementById('resultModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const closeModalSpan = document.querySelector('.close-modal');
+    const serviceBtns = document.querySelectorAll('.service-btn');
+    const serviceTypeSelect = document.getElementById('serviceType');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalMessage = document.getElementById('modalMessage');
+    
+    // ===== إدارة قائمة التنقل للشاشات الصغيرة =====
+    menuBtn.addEventListener('click', function() {
+        navLinks.classList.toggle('active');
+        menuBtn.innerHTML = navLinks.classList.contains('active') 
+            ? '<i class="fas fa-times"></i>' 
+            : '<i class="fas fa-bars"></i>';
+    });
+    
+    // إغلاق القائمة عند النقر على رابط
+    document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', function() {
+            navLinks.classList.remove('active');
+            menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+        });
+    });
+    
+    // ===== إضافة تأثير التمرير الناعم =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    
+    // ===== إضافة تأثير على شريط التنقل عند التمرير =====
+    window.addEventListener('scroll', function() {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 50) {
+            navbar.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            navbar.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+        } else {
+            navbar.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            navbar.style.backgroundColor = 'white';
+        }
+        
+        // إضافة active للروابط حسب التمرير
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if (scrollY >= (sectionTop - 150)) {
+                current = section.getAttribute('id');
+            }
+        });
+        
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${current}`) {
+                link.classList.add('active');
+            }
+        });
+    });
+    
+    // ===== إعداد أزرار الخدمات =====
+    serviceBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const serviceType = this.getAttribute('data-service');
+            serviceTypeSelect.value = serviceType;
+            
+            // التمرير إلى قسم الطلب
+            document.querySelector('#request').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+            
+            // إعطاء التركيز لصندوق الاختيار
+            setTimeout(() => {
+                serviceTypeSelect.focus();
+            }, 500);
+        });
+    });
+    
+    // ===== إدارة نموذج طلب الخدمة =====
+    serviceRequestForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // جمع البيانات من النموذج
+        const formData = {
+            name: document.getElementById('name').value,
+            phone: document.getElementById('phone').value,
+            serviceType: document.getElementById('serviceType').value,
+            date: document.getElementById('date').value,
+            details: document.getElementById('details').value,
+            timestamp: new Date().toLocaleString()
+        };
+        
+        // التحقق من البيانات
+        if (!formData.name || !formData.phone || !formData.serviceType || !formData.date) {
+            showResult('خطأ في البيانات', 'يرجى ملء جميع الحقول المطلوبة', 'error');
+            return;
+        }
+        
+        // التحقق من رقم الهاتف
+        const phoneRegex = /^05\d{8}$/;
+        if (!phoneRegex.test(formData.phone)) {
+            showResult('رقم هاتف غير صحيح', 'يرجى إدخال رقم هاتف صحيح (يبدأ بـ 05 ويتكون من 10 أرقام)', 'error');
+            return;
+        }
+        
+        // التحقق من التاريخ
+        const selectedDate = new Date(formData.date);
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        
+        if (selectedDate < today) {
+            showResult('تاريخ غير صحيح', 'يرجى اختيار تاريخ صالح في المستقبل', 'error');
+            return;
+        }
+        
+        // عرض رسالة النجاح
+        showResult(
+            'تم استلام طلبك بنجاح!',
+            `شكراً ${formData.name} على طلب خدمة "${formData.serviceType}"<br>
+            سنقوم بالتواصل معك على الرقم ${formData.phone} لتأكيد الموعد<br>
+            رقم الطلب: #${Math.floor(100000 + Math.random() * 900000)}`,
+            'success'
+        );
+        
+        // حفظ الطلب في localStorage (لتطوير تجربة المستخدم)
+        saveRequestToLocalStorage(formData);
+        
+        // إعادة تعيين النموذج
+        setTimeout(() => {
+            serviceRequestForm.reset();
+        }, 2000);
+    });
+    
+    // ===== إدارة نموذج الاتصال =====
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const formData = {
+            name: this.querySelector('input[type="text"]').value,
+            email: this.querySelector('input[type="email"]').value,
+            subject: this.querySelectorAll('input[type="text"]')[1].value,
+            message: this.querySelector('textarea').value,
+            timestamp: new Date().toLocaleString()
+        };
+        
+        if (!formData.name || !formData.email || !formData.subject || !formData.message) {
+            showResult('خطأ في البيانات', 'يرجى ملء جميع الحقول المطلوبة', 'error');
+            return;
+        }
+        
+        showResult(
+            'تم إرسال رسالتك بنجاح!',
+            `شكراً ${formData.name} على تواصلك معنا<br>
+            سنقوم بالرد على رسالتك خلال 24 ساعة عمل`,
+            'success'
+        );
+        
+        setTimeout(() => {
+            contactForm.reset();
+        }, 2000);
+    });
+    
+    // ===== إدارة النافذة المنبثقة =====
+    function showResult(title, message, type) {
+        modalTitle.textContent = title;
+        modalMessage.innerHTML = message;
+        
+        // تغيير الأيقونة حسب النوع
+        const modalIcon = document.querySelector('.modal-icon i');
+        modalIcon.className = type === 'success' 
+            ? 'fas fa-check-circle' 
+            : 'fas fa-exclamation-circle';
+        modalIcon.style.color = type === 'success' 
+            ? '#27ae60' 
+            : '#ff6b6b';
+        
+        // إظهار النافذة
+        resultModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+    
+    // إغلاق النافذة
+    closeModalBtn.addEventListener('click', closeModal);
+    closeModalSpan.addEventListener('click', closeModal);
+    
+    // إغلاق النافذة عند النقر خارجها
+    resultModal.addEventListener('click', function(e) {
+        if (e.target === resultModal) {
+            closeModal();
+        }
+    });
+    
+    // إغلاق النافذة بالزر ESC
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && resultModal.classList.contains('active')) {
+            closeModal();
+        }
+    });
+    
+    function closeModal() {
+        resultModal.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    }
+    
+    // ===== وظيفة حفظ الطلب في localStorage =====
+    function saveRequestToLocalStorage(requestData) {
+        try {
+            // الحصول على الطلبات السابقة أو إنشاء مصفوفة جديدة
+            const existingRequests = JSON.parse(localStorage.getItem('serviceRequests')) || [];
+            
+            // إضافة الطلب الجديد
+            existingRequests.unshift({
+                ...requestData,
+                id: Date.now(),
+                status: 'قيد المراجعة'
+            });
+            
+            // حفظ فقط آخر 50 طلب
+            if (existingRequests.length > 50) {
+                existingRequests.pop();
+            }
+            
+            // حفظ في localStorage
+            localStorage.setItem('serviceRequests', JSON.stringify(existingRequests));
+            
+            console.log('تم حفظ الطلب بنجاح في localStorage');
+        } catch (error) {
+            console.error('خطأ في حفظ الطلب:', error);
+        }
+    }
+    
+    // ===== إعداد التاريخ في حقل تاريخ الخدمة =====
+    function setupDateInput() {
+        const dateInput = document.getElementById('date');
+        if (dateInput) {
+            // تعيين الحد الأدنى للتاريخ (اليوم)
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.min = today;
+            
+            // تعيين تاريخ افتراضي (بعد 3 أيام)
+            const threeDaysLater = new Date();
+            threeDaysLater.setDate(threeDaysLater.getDate() + 3);
+            dateInput.value = threeDaysLater.toISOString().split('T')[0];
+        }
+    }
+    
+    // ===== إعداد رسائل الترحيب =====
+    function setupWelcomeMessage() {
+        const hour = new Date().getHours();
+        let greeting;
+        
+        if (hour < 12) {
+            greeting = 'صباح الخير!';
+        } else if (hour < 18) {
+            greeting = 'مساء الخير!';
+        } else {
+            greeting = 'مساء الخير!';
+        }
+        
+        // تحديث عنوان الصفحة مع الرسالة الترحيبية
+        const heroTitle = document.querySelector('.hero-title');
+        if (heroTitle) {
+            const originalText = heroTitle.textContent;
+            heroTitle.innerHTML = `${greeting}<br>${originalText}`;
+        }
+    }
+    
+    // ===== تهيئة المؤثرات والرسوم المتحركة =====
+    function initializeAnimations() {
+        // إضافة تأثيرات للبطاقات عند التمرير
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+        
+        // مراقبة العناصر المراد تحريكها
+        document.querySelectorAll('.service-card, .step, .feature').forEach(el => {
+            observer.observe(el);
+        });
+    }
+    
+    // ===== تهيئة جميع الميزات =====
+    setupDateInput();
+    setupWelcomeMessage();
+    initializeAnimations();
+    
+    // ===== دالة لحفظ الطلبات في ملف (للتطوير) =====
+    window.downloadRequests = function() {
+        try {
+            const requests = JSON.parse(localStorage.getItem('serviceRequests')) || [];
+            if (requests.length === 0) {
+                alert('لا توجد طلبات محفوظة');
+                return;
+            }
+            
+            const dataStr = JSON.stringify(requests, null, 2);
+            const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
+            const exportFileDefaultName = 'طلبات_الخدمات.json';
+            
+            const linkElement = document.createElement('a');
+            linkElement.setAttribute('href', dataUri);
+            linkElement.setAttribute('download', exportFileDefaultName);
+            linkElement.click();
+        } catch (error) {
+            console.error('خطأ في تصدير الطلبات:', error);
+        }
+    };
+    
+    // ===== إضافة مؤشر التحميل =====
+    window.addEventListener('load', function() {
+        // إخفاء مؤشر التحميل
+        setTimeout(() => {
+            document.body.classList.add('loaded');
+        }, 500);
+    });
+    
+    // ===== إضافة صوت تنبيه عند النجاح =====
+    function playSuccessSound() {
+        try {
+            const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+            
+            oscillator.frequency.value = 800;
+            oscillator.type = 'sine';
+            
+            gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 1);
+            
+            oscillator.start(audioContext.currentTime);
+            oscillator.stop(audioContext.currentTime + 1);
+        } catch (error) {
+            console.log('لا يمكن تشغيل الصوت في هذا المتصفح');
+        }
+    }
+    
+    // إعادة تشغيل الصوت عند النجاح
+    document.addEventListener('success', function() {
+        playSuccessSound();
+    });
+});
+
+// ===== إضافة تأثيرات CSS ديناميكية =====
+const style = document.createElement('style');
+style.textContent = `
+    .loaded * {
+        animation-duration: 0.5s !important;
+    }
+    
+    .animated {
+        animation: fadeInUp 0.6s ease forwards;
+    }
+    
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .service-card.animated {
+        animation-delay: calc(var(--card-index, 0) * 0.1s);
+    }
+    
+    .loading-spinner {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(255,255,255,0.9);
+        z-index: 9999;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .spinner {
+        width: 50px;
+        height: 50px;
+        border: 5px solid #f3f3f3;
+        border-top: 5px solid var(--primary-color);
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+    }
+    
+    @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+`;
+
+document.head.appendChild(style);
+
+// ===== دالة لإظهار وإخفاء مؤشر التحميل =====
+window.showLoading = function() {
+    let spinner = document.getElementById('loadingSpinner');
+    if (!spinner) {
+        spinner = document.createElement('div');
+        spinner.id = 'loadingSpinner';
+        spinner.className = 'loading-spinner';
+        spinner.innerHTML = '<div class="spinner"></div>';
+        document.body.appendChild(spinner);
+    }
+    spinner.style.display = 'flex';
+};
+
+window.hideLoading = function() {
+    const spinner = document.getElementById('loadingSpinner');
+    if (spinner) {
+        spinner.style.display = 'none';
+    }
+};
+
+// ===== تهيئة فهرس البطاقات للرسوم المتحركة =====
+document.querySelectorAll('.service-card').forEach((card, index) => {
+    card.style.setProperty('--card-index', index);
+});
+
+console.log('تم تحميل جميع الملفات بنجاح!');
+MIT License
+
+Copyright (c) 2026 نحن الحل
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
